@@ -21,4 +21,4 @@ client.on("messageCreate", (msg) => {
 });
 
 // Faz login usando o token (puxado das variáveis do Render)
-client.login(process.env.MTQzNTAyNTI4ODg2NDk4OTIzNQ.GJZXJz.cOEl0784y0tx9M2UAiHF8T847Kt2XHhmdCJND0);
+client.login(process.env.j);
